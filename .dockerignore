@@ -1,0 +1,15 @@
+node_modules
+.next
+.git
+.gitignore
+.dockerignore
+Dockerfile
+*.md
+.env
+.env.*
+prisma/*.db
+prisma/*.db-journal
+coverage
+.DS_Store
+.vscode
+.idea
